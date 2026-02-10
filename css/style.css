@@ -1,0 +1,599 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+    box-sizing: border-box;
+    border: 3.4px solid #f3eeed;
+}
+
+.logo img {
+    width: 80px;
+    height: auto;
+}
+
+.nav-right {
+    margin-left: auto;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-right a {
+    text-decoration: none;
+    color: #000;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.nav-right a.muted {
+    color: #bdbdbd;
+}
+
+.nav-right a:hover {
+    opacity: 0.7;
+}
+
+.hero {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 120px 60px;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    box-sizing: border-box;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 0 0 30px 0;
+}
+
+.hero-cta {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.4;
+    /* text-decoration: underline; */
+    margin: 0;
+}
+
+.hero-image {
+    flex: 1.2;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    /* important */
+}
+
+.hero-image img {
+    transition: transform 0.8s ease;
+}
+
+.hero-image img:hover {
+    transform: scale(3);
+    /* zoom effect */
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.in {
+    text-decoration: underline;
+}
+
+/* section division */
+
+.section-divider {
+    height: 25px;
+    background: linear-gradient(to bottom,
+            #ffffff 0%,
+            #ffffff 50%,
+            #ffffff 100%);
+}
+
+
+/* Skills section */
+.skills-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 120px 60px;
+    box-sizing: content-box;
+}
+
+
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.skill-group h3 {
+    font-size: 16px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill-list span {
+    border: 1px solid #ddd;
+    padding: 6px 14px;
+    font-size: 13px;
+    border-radius: 20px;
+    transition: all 0.25s ease;
+}
+
+.skill-list span:hover {
+    background: #000;
+    color: #fff;
+    border-color: #000;
+    transition: all 0.4s linear 0s;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* About me section */
+.about-section {
+    max-width: 1100px;
+    margin: 80px auto;
+    padding: 0 20px;
+    font-family: "Inter", sans-serif;
+    color: #111;
+}
+
+.about-header h2 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.about-header hr {
+    margin-top: 8px;
+    border: none;
+    border-top: 1px solid #333;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 60px;
+    margin-top: 40px;
+}
+
+.about-left p {
+    font-size: 14.5px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+    color: #222;
+}
+
+.about-right h4 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.about-right details {
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+
+.about-right summary {
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    list-style: none;
+}
+
+.about-right summary::marker {
+    display: none;
+}
+
+.about-right p {
+    margin-top: 10px;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.skills-strip {
+    margin-top: 40px;
+    padding-top: 14px;
+    border-top: 1px solid #ddd;
+    font-size: 12.5px;
+    color: #444;
+    text-align: center;
+}
+
+/* clent feedback */
+
+/* Viewport */
+.testimonial-viewport {
+    width: 700px;
+    overflow: hidden;
+}
+
+/* Horizontal track */
+.testimonial-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+/* Each slide */
+.testimonial {
+    min-width: 700px;
+    text-align: center;
+}
+
+/* Radio-driven movement */
+#slide1:checked~.testimonial-box .testimonial-track {
+    transform: translateX(0);
+}
+
+#slide2:checked~.testimonial-box .testimonial-track {
+    transform: translateX(-700px);
+}
+
+#slide3:checked~.testimonial-box .testimonial-track {
+    transform: translateX(-1400px);
+}
+
+/* Dots */
+.slider-dots {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.slider-dots label {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #ccc;
+    cursor: pointer;
+}
+
+#slide1:checked~.slider-dots label:nth-child(1),
+#slide2:checked~.slider-dots label:nth-child(2),
+#slide3:checked~.slider-dots label:nth-child(3) {
+    background: #111;
+}
+
+/* Buttons still look the same */
+.nav-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+/* testimonial allignment */
+/* === SECTION ALIGNMENT === */
+.testimonials-section {
+    max-width: 1100px;
+    margin: 80px auto;
+    padding: 0 20px;
+    font-family: "Inter", sans-serif;
+    color: #111;
+}
+
+/* === HEADER === */
+.testimonials-header h2 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.testimonials-header hr {
+    margin-top: 8px;
+    border: none;
+    border-top: 1px solid #333;
+}
+
+/* === SLIDER CONTAINER === */
+.testimonial-box {
+    margin-top: 40px;
+    border: 1px solid #ddd;
+    padding: 40px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+}
+
+/* === NAV BUTTONS === */
+.nav-btn {
+    background: none;
+    border: 1px solid #ccc;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+/* === VIEWPORT === */
+.testimonial-viewport {
+    width: 100%;
+    max-width: 700px;
+    /* aligns with content column */
+    overflow: hidden;
+}
+
+/* === SLIDE TRACK === */
+.testimonial-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+/* === EACH SLIDE === */
+.testimonial {
+    min-width: 100%;
+    text-align: center;
+}
+
+/* === TEXT === */
+.testimonial-text {
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: #222;
+    margin-bottom: 14px;
+}
+
+.testimonial-author {
+    font-size: 13px;
+    color: #555;
+}
+
+/* === DOTS ALIGNMENT === */
+.slider-dots {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* sayhelli */
+
+/* === CONTACT SECTION === */
+.contact-section {
+    max-width: 1100px;
+    margin: 100px auto;
+    padding: 0 20px;
+    font-family: "Inter", sans-serif;
+    color: #111;
+}
+
+/* Header */
+.contact-header h2 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.contact-header hr {
+    margin-top: 8px;
+    border: none;
+    border-top: 1px solid #333;
+}
+
+/* Layout */
+.contact-content {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 60px;
+}
+
+/* Left text */
+.contact-text p {
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: #222;
+    margin-bottom: 16px;
+}
+
+.contact-email {
+    font-size: 14px;
+    color: #444;
+}
+
+/* Form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-row {
+    display: flex;
+    gap: 16px;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 12px;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    border: 1px solid #ccc;
+    padding: 8px 10px;
+    font-size: 13.5px;
+    font-family: inherit;
+}
+
+.form-group textarea {
+    resize: none;
+}
+
+/* Button */
+.send-btn {
+    width: fit-content;
+    padding: 8px 18px;
+    font-size: 13px;
+    border: 1px solid #111;
+    background: none;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+}
+
+/* footer section */
+
+/* === FOOTER === */
+.footer {
+    margin-top: 120px;
+    border-top: 1px solid #ddd;
+    font-family: "Inter", sans-serif;
+    color: #111;
+}
+
+/* Container */
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px 40px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 60px;
+}
+
+/* Brand */
+.footer-brand h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.footer-brand p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #333;
+}
+
+/* Links */
+.footer-links h4,
+.footer-contact h4 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    font-size: 13.5px;
+    color: #333;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Contact */
+.footer-contact p {
+    font-size: 13.5px;
+    margin-bottom: 10px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 14px;
+}
+
+.footer-socials a {
+    font-size: 13.5px;
+    text-decoration: none;
+    color: #111;
+    border-bottom: 1px solid transparent;
+}
+
+.footer-socials a:hover {
+    border-color: #111;
+}
+
+/* Bottom */
+.footer-bottom {
+    border-top: 1px solid #eee;
+    text-align: center;
+    padding: 16px 20px;
+    font-size: 12.5px;
+    color: #555;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
+
+/* top to bottom scrooll */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* section {
+    scroll-margin-top: 80px; 
+} */
+
+
+#skills,
+#about,
+#work,
+#contact {
+    scroll-margin-top: 80px;
+}
